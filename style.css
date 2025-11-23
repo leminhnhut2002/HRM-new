@@ -1,0 +1,21 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+h2 { margin-bottom: 10px; }
+.question { margin-bottom: 15px; padding: 10px; border: 1px solid #ddd; border-radius: 5px; }
+.options { margin-top: 5px; display: flex; flex-direction: column; }
+.option {
+    margin: 3px 0;
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    cursor: pointer;
+    user-select: none;
+}
+.option.selected { background-color: #cce5ff; } /* xanh nhạt khi chọn */
+.option.correct { background-color: #28a745; color: white; } /* xanh lá khi đúng */
+.option.wrong { background-color: #dc3545; color: white; } /* đỏ khi sai */
+button { padding: 10px 20px; margin-top: 15px; cursor: pointer; }
+#timer { font-weight: bold; margin-bottom: 20px; color: #333; }
+#result { margin-top:20px;font-size:18px;font-weight:bold; }
